@@ -1,20 +1,20 @@
 {
-  "version": "1.4.3+51",
+  "version": "1.4.3+52",
   "files": [
     {
-      "name": "Guiyi-1.4.3+51-arm64-v8a.apk",
+      "name": "Guiyi-1.4.3+52-arm64-v8a.apk",
       "urls": [
-        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+51-arm64-v8a.apk",
-        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+51-arm64-v8a.apk",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+51-arm64-v8a.apk",
-        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+51-arm64-v8a.apk",
-        "https://cdn.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+51-arm64-v8a.apk",
-        "https://fastly.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+51-arm64-v8a.apk",
-        "https://gcore.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+51-arm64-v8a.apk",
-        "https://testingcf.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+51-arm64-v8a.apk"
+        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+52-arm64-v8a.apk",
+        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+52-arm64-v8a.apk",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+52-arm64-v8a.apk",
+        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+52-arm64-v8a.apk",
+        "https://cdn.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+52-arm64-v8a.apk",
+        "https://fastly.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+52-arm64-v8a.apk",
+        "https://gcore.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+52-arm64-v8a.apk",
+        "https://testingcf.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+52-arm64-v8a.apk"
       ],
-      "size": 30951879,
-      "sha256": "66d341dc77e4a01f34bdf0500b3bd4541be0191c73059f70fac0beba1612cf27"
+      "size": 30951719,
+      "sha256": "dee40631c968c7dda849a045dcc8348e9e4e9fa6090a5788c286dd2bb4faaf46"
     }
   ]
 }
