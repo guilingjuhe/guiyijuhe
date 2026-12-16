@@ -1,20 +1,20 @@
 {
-  "version": "1.4.3+54",
+  "version": "1.4.3+56",
   "files": [
     {
-      "name": "Guiyi-1.4.3+54-arm64-v8a.apk",
+      "name": "Guiyi-1.4.3+56-beta-arm64-v8a.apk",
       "urls": [
-        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+54-arm64-v8a.apk",
-        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+54-arm64-v8a.apk",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+54-arm64-v8a.apk",
-        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+54-arm64-v8a.apk",
-        "https://cdn.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+54-arm64-v8a.apk",
-        "https://fastly.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+54-arm64-v8a.apk",
-        "https://gcore.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+54-arm64-v8a.apk",
-        "https://testingcf.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+54-arm64-v8a.apk"
+        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+56-beta-arm64-v8a.apk",
+        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+56-beta-arm64-v8a.apk",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+56-beta-arm64-v8a.apk",
+        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+56-beta-arm64-v8a.apk",
+        "https://cdn.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+56-beta-arm64-v8a.apk",
+        "https://fastly.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+56-beta-arm64-v8a.apk",
+        "https://gcore.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+56-beta-arm64-v8a.apk",
+        "https://testingcf.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+56-beta-arm64-v8a.apk"
       ],
-      "size": 30951715,
-      "sha256": "a44c882f41976a47e9a08b24bf8b58b19b55e86b43839fed73001bb24d596548"
+      "size": 30952971,
+      "sha256": "317ba83c79784945ad3c343c7d8f3f465924e181fe593701d8da62ce51abb384"
     }
   ]
 }
