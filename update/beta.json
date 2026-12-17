@@ -1,20 +1,20 @@
 {
-  "version": "1.4.3+57",
+  "version": "1.4.3+58",
   "files": [
     {
-      "name": "Guiyi-1.4.3+57-beta-arm64-v8a.apk",
+      "name": "Guiyi-1.4.3+58-beta-arm64-v8a.apk",
       "urls": [
-        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+57-beta-arm64-v8a.apk",
-        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+57-beta-arm64-v8a.apk",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+57-beta-arm64-v8a.apk",
-        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+57-beta-arm64-v8a.apk",
-        "https://cdn.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+57-beta-arm64-v8a.apk",
-        "https://fastly.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+57-beta-arm64-v8a.apk",
-        "https://gcore.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+57-beta-arm64-v8a.apk",
-        "https://testingcf.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+57-beta-arm64-v8a.apk"
+        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+58-beta-arm64-v8a.apk",
+        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+58-beta-arm64-v8a.apk",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+58-beta-arm64-v8a.apk",
+        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+58-beta-arm64-v8a.apk",
+        "https://cdn.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+58-beta-arm64-v8a.apk",
+        "https://fastly.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+58-beta-arm64-v8a.apk",
+        "https://gcore.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+58-beta-arm64-v8a.apk",
+        "https://testingcf.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+58-beta-arm64-v8a.apk"
       ],
-      "size": 30957647,
-      "sha256": "1e8b2f40d0b9183885e68a7dd72cffa30172e467c78dbe5c2ceeb09944d2c641"
+      "size": 30963011,
+      "sha256": "f337b118044c8f9c0052d07cfb9cdbc2d37c7dd7bbe7046fc4a3257585518fa7"
     }
   ]
 }
