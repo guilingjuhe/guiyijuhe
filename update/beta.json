@@ -1,20 +1,21 @@
 {
-  "version": "1.4.3+63",
+  "version": "1.4.3+65",
   "files": [
     {
-      "name": "Guiyi-1.4.3+63-beta-arm64-v8a.apk",
+      "name": "Guiyi-1.4.3+65-beta-arm64-v8a.apk",
       "urls": [
-        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+63-beta-arm64-v8a.apk",
-        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+63-beta-arm64-v8a.apk",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+63-beta-arm64-v8a.apk",
-        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+63-beta-arm64-v8a.apk",
-        "https://cdn.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+63-beta-arm64-v8a.apk",
-        "https://fastly.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+63-beta-arm64-v8a.apk",
-        "https://gcore.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+63-beta-arm64-v8a.apk",
-        "https://testingcf.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+63-beta-arm64-v8a.apk"
+        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+65-beta-arm64-v8a.apk",
+        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+65-beta-arm64-v8a.apk",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+65-beta-arm64-v8a.apk",
+        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+65-beta-arm64-v8a.apk",
+        "https://gh-proxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+65-beta-arm64-v8a.apk",
+        "https://cdn.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+65-beta-arm64-v8a.apk",
+        "https://fastly.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+65-beta-arm64-v8a.apk",
+        "https://gcore.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+65-beta-arm64-v8a.apk",
+        "https://testingcf.jsdelivr.net/gh/guilingjuhe/guiyijuhe@main/apk/Guiyi-1.4.3+65-beta-arm64-v8a.apk"
       ],
-      "size": 30965135,
-      "sha256": "40a14f817f7e4f0044a26a023a5106690d11b3b9380cc9011de04ec951de60d0"
+      "size": 30960831,
+      "sha256": "8caca3b6b2091e6e5a93037ea8ddd55f4ab3b9838dc8c846664397c3d1826f1c"
     }
   ]
 }
