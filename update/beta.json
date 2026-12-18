@@ -1,24 +1,24 @@
 {
-  "version": "1.4.3+81",
+  "version": "1.4.3+82",
   "files": [
     {
-      "name": "Guiyi-1.4.3+81-beta-arm64-v8a.apk",
+      "name": "Guiyi-1.4.3+82-beta-arm64-v8a.apk",
       "urls": [
-        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://gh-proxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://gh-proxy.org/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://hk.gh-proxy.org/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://gh.monlor.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://hub.ddayh.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk",
-        "https://wget.la/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+81-beta-arm64-v8a.apk"
+        "https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://ghfast.top/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://ghproxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://gh-proxy.net/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://gh-proxy.org/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://hk.gh-proxy.org/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://gh.monlor.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://hub.ddayh.com/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk",
+        "https://wget.la/https://raw.githubusercontent.com/guilingjuhe/guiyijuhe/main/apk/Guiyi-1.4.3+82-beta-arm64-v8a.apk"
       ],
-      "size": 31784819,
-      "sha256": "ef0eacc7368fcf09a954e2596ee3eb9c85ffb0f61b8fa60eb12a33873415c74b"
+      "size": 31783587,
+      "sha256": "f788e5ddc084bd5241ef2edbcf40a2cf5f33beb46e73d0e17858b52ac0ef43d6"
     }
   ]
 }
