@@ -3,8 +3,15 @@
 </div>
 
 <div align="center">
-  <img src="images/avbox.svg" width="120" alt="AVBox"/>
+  <img src="images/guiyi-avatar.png" width="120" alt="归一"/>
   <br/>
+  <h1>归一</h1>
+</div>
+
+## 下载
+
+- 正式版：[apk/official](apk/official/)
+- 内测版：[apk/beta](apk/beta/)
 
 # 免责声明与用户协议
 
